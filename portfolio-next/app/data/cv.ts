@@ -79,7 +79,7 @@ export const experience: ExperienceEntry[] = [
     {
         role: "Research Trainee (Erasmus+)",
         org: "CENTEC, Instituto Superior Técnico",
-        orgUrl: "http://www.centec.tecnico.ulisboa.pt/centec/index.aspx",
+        orgUrl: "http://www.centec.tecnico.ulisboa.pt/en/centec/personnel.aspx?id=2",
         period: "Sep 2026 - Present",
         current: true,
         employment: "Full-time",
@@ -95,19 +95,35 @@ export const experience: ExperienceEntry[] = [
         orgUrl: "https://itukat.itu.edu.tr/en/home/",
         period: "Aug 2025 - Present",
         current: true,
-        context: "Work is under confidentiality; descriptions focus on methods.",
+        context: "Experimental hydrodynamics and hydroacoustics under cavitating and non-cavitating conditions.",
         cvNote: "Confidential projects; described by method.",
         bullets: [
+            "Measured forces, moments, pressure and underwater noise on submerged body models with and without propellers.",
+            "Used particle image velocimetry (PIV) to investigate vortex-vortex interactions in the wakes of vertically stacked hydrofoils with different section profiles, and characterised the associated underwater noise.",
+            "Measured propeller thrust and torque to generate open-water performance curves, and used acoustic measurements to characterise propeller noise.",
+            "Contributed to experimental investigations of artificial supercavitation in the cavitation tunnel.",
+            "Developed two laboratory control applications, one for the servomotors of a counter-rotating propeller (CRP) dynamometer and one for an Alicat mass flow controller.",
+            "Conducted CFD analysis in ANSYS Fluent and OpenFOAM to predict hydrodynamic forces and moments and compared the results with experimental measurements.",
+        ],
+        cvBullets: [
             "Force and moment analysis in CFD simulations, validated against experimental (EFD) data.",
             "Development of control and automation algorithms for engineering applications.",
         ],
     },
     {
-        role: "Student Observer",
+        role: "Junior Researcher",
         org: "ITU Ata Nutku Towing Tank",
-        period: "Sep 2024 - Jul 2026",
+        orgUrl: "https://www.linkedin.com/company/ituatanutku/",
+        period: "Mar 2024 - Jul 2026",
         current: false,
+        context: "Participated in model-scale towing tank experiments covering the following.",
         bullets: [
+            "Wake surveys: Pitot-tube measurements of the ship wake at the propeller plane.",
+            "Resistance and self-propulsion: Dynamometer-based tests, including resistance comparisons between bare-hull and appended configurations.",
+            "Seakeeping: Model response tests at different wave headings and frequencies, including acceleration measurements and response amplitude operator (RAO) analysis.",
+            "Submerged-body hydrodynamics: Tests on free-surface effects at shallow submergence and captive tests using a Vertical Planar Motion Mechanism (VPMM).",
+        ],
+        cvBullets: [
             "Observed resistance, propulsion and seakeeping experiments and towing-tank test procedures.",
         ],
     },
@@ -120,10 +136,10 @@ export const experience: ExperienceEntry[] = [
         employment: "Full-time",
         context: "Naval shipyard; combat and navigation systems are confidential, so this covers propulsion, assembly and quality work.",
         bullets: [
-            "Gas turbine (GE LM2500) foundation mounting and precision coupling alignment with micrometer and dial comparator.",
-            "Propeller shaft line alignment using optical levelling and a wall-mounted reflector reference network.",
-            "Controllable-pitch propeller blade-bolt assembly with elongation-controlled tightening and crack inspection (NDT).",
-            "CODAG propulsion plant (twin diesel + GE LM2500, MRG/CCG transmission); hull surface preparation and coating.",
+            "Documented GE LM2500 gas turbine installation on a combined diesel and gas turbine (CODAG) propulsion system, covering foundation mounting and precision turbine-to-gearbox coupling alignment.",
+            "Followed fixed-pitch propeller and shaft-line work on a landing craft, including the use of optical references and a taut wire to establish the shaft centreline.",
+            "Observed controllable-pitch propeller (CPP) blade assembly, including elongation-controlled bolt tightening, thread inspection and non-destructive crack testing.",
+            "Examined shipboard HVAC and chilled-water systems, including air-handling units, heating and cooling coils, and central chillers.",
         ],
         cvBullets: [
             "Gas turbine (GE LM2500) foundation mounting and precision coupling alignment.",
@@ -142,10 +158,10 @@ export const experience: ExperienceEntry[] = [
         current: false,
         employment: "Full-time",
         bullets: [
-            "Inspection and maintenance of main engines, hydraulic systems and generators.",
-            "Air compressor overhaul including cooling system repair.",
-            "Marine pump maintenance including ballast water treatment systems.",
-            "Welding, pipe installation and surface coating.",
+            "Assisted with a main-engine overhaul by cleaning piston-rod stuffing box housings and followed the inspection and refitting of main bearings.",
+            "Tracked auxiliary machinery maintenance, including cylinder liner installation on diesel generators, alternator cleaning and servicing of hydraulic power packs and service-air compressors.",
+            "Followed freshwater pump reassembly, renewal of ballast and seawater piping, and inspection and pressure testing of shipboard valves.",
+            "Documented the hydraulic removal of a 43-tonne propeller and followed stern-tube seal replacement and bow thruster disassembly.",
         ],
         cvBullets: [
             "Main engine, hydraulic and generator maintenance; compressor and ballast pump overhaul.",
@@ -160,12 +176,12 @@ export const experience: ExperienceEntry[] = [
         role: "Mechanical Engineering Intern",
         org: "Mensa Makina",
         orgUrl: "https://www.mensamakina.com/",
-        period: "Aug - Sep 2023",
+        period: "Sep 2023",
         current: false,
         employment: "Full-time",
         bullets: [
-            "Designed and installed a ventilation system for a sheet-metal processing line, including duct layout and airflow planning.",
-            "Fabricated sheet-metal components (pipes, flanges, air filters) for the ventilation unit.",
+            "Designed a ventilation and filtration system for a sheet-metal processing line.",
+            "Fabricated duct sections, flanges and installed the ventilation system on site.",
         ],
         cvBullets: [
             "Designed, fabricated and installed a ventilation system for a sheet-metal processing line.",
@@ -174,14 +190,14 @@ export const experience: ExperienceEntry[] = [
 ];
 
 export const skills: { label: string; items: string[] }[] = [
-    { label: "CFD & analysis", items: ["STAR-CCM+", "ANSYS Fluent", "OpenFOAM", "Maxsurf", "High Performance Computing (HPC)"] },
-    { label: "Design", items: ["SolidWorks", "Rhinoceros 3D", "AutoCAD"] },
-    { label: "Programming", items: ["Python", "C / C++", "MATLAB", "Arduino"] },
+    { label: "CFD & analysis", items: ["OpenFOAM", "ANSYS (Fluent, APDL)", "STAR-CCM+", "MAXSURF", "High Performance Computing (HPC)"] },
+    { label: "Design", items: ["SolidWorks", "Rhinoceros 3D", "AutoCAD", "ANSYS (Design Modeler, SpaceClaim)"] },
+    { label: "Programming", items: ["Python", "MATLAB", "C++", "C", "Arduino", "Linux"] },
 ];
 
 export const languages: { name: string; level: string }[] = [
     { name: "Turkish", level: "Native" },
-    { name: "English", level: "Professional working proficiency" },
+    { name: "English", level: "C1" },
     { name: "German", level: "B1 (telc)" },
 ];
 
@@ -226,15 +242,15 @@ export const certifications: Certification[] = [
             note: "GMO: Chamber of Naval Architects and Marine Engineers of Türkiye (Gemi Mühendisleri Odası). Translated from the Turkish original shown above.",
         },
     },
-    { name: "Certified SolidWorks Associate (CSWA)", issuer: "Dassault Systèmes", short: "SolidWorks CSWA", url: "https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-9JG2FEML5U" },
-    { name: "telc Deutsch B1", issuer: "telc", short: "telc Deutsch B1", url: "https://results.telc.net/qr/JfgH5TJpT96WF1qbG0pVcwnzx5BYe0eNiHHrqN_Mq3Lnsl3NNCVKvam7jM_xm5zr" },
-    { name: "Scientific Computing with Python", issuer: "freeCodeCamp", short: "Python (freeCodeCamp)", url: "https://www.freecodecamp.org/certification/muhali-itu/scientific-computing-with-python-v7" },
-    { name: "AutoCAD", issuer: "Coursera", short: "AutoCAD (Coursera)", url: "https://coursera.org/verify/LXRP49PG83TZ" },
-    { name: "Arduino", issuer: "Udemy", short: "Arduino (Udemy)", url: "https://www.udemy.com/certificate/UC-74396a11-d4a8-4924-947b-f6af469f287e/" },
+    { name: "Certified SolidWorks Associate (CSWA)", issuer: "Dassault Systèmes", short: "SolidWorks CSWA", date: "Sep 2023", url: "https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-9JG2FEML5U" },
+    { name: "telc Deutsch B1", issuer: "telc", short: "telc Deutsch B1", date: "Jun 2023", url: "https://results.telc.net/qr/JfgH5TJpT96WF1qbG0pVcwnzx5BYe0eNiHHrqN_Mq3Lnsl3NNCVKvam7jM_xm5zr" },
+    { name: "Scientific Computing with Python", issuer: "freeCodeCamp", short: "Python (freeCodeCamp)", date: "Jul 2023", url: "https://www.freecodecamp.org/certification/muhali-itu/scientific-computing-with-python-v7" },
+    { name: "AutoCAD", issuer: "Autodesk", short: "AutoCAD (Autodesk)", date: "Sep 2023", url: "https://www.coursera.org/account/accomplishments/verify/LXRP49PG83TZ" },
+    { name: "Arduino", issuer: "Udemy", short: "Arduino (Udemy)", date: "Jan 2025", url: "https://www.udemy.com/certificate/UC-74396a11-d4a8-4924-947b-f6af469f287e/" },
 ];
 
 export const memberships = [{ name: "SNAME", role: "Student Member", full: "Society of Naval Architects & Marine Engineers", url: "https://www.sname.org" }];
 
 export const activities = ["ITU Shipbuilding Engineering Club"];
 
-export const interests = ["Hydrodynamics", "Hydroacoustics", "Propeller and ship design", "Marine and autonomous systems", "AI"];
+export const interests = ["Hydrodynamics", "Hydroacoustics", "Propeller and ship design", "Marine and autonomous systems", "AI Applications for Marine Engineering", "Digital Twin"];
