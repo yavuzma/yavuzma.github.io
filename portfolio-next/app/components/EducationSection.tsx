@@ -29,6 +29,14 @@ export default function EducationSection() {
                             <ul>
                                 {e.details.map((d) => <li key={d}>{d}</li>)}
                             </ul>
+                            {e.honours && (
+                                <div className="card__clubs">
+                                    <p className="card__label">Honours</p>
+                                    <ul>
+                                        {e.honours.map((h) => <li key={h}>{h}</li>)}
+                                    </ul>
+                                </div>
+                            )}
                             {e.clubs && (
                                 <div className="card__clubs">
                                     <p className="card__label">Clubs</p>

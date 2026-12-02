@@ -27,6 +27,8 @@ export type EducationEntry = {
     grade?: { label: string; value: string; scale: string };
     details: string[];
     clubs?: string[];
+    // Shown on the site's education card only.
+    honours?: string[];
     verify?: { url: string; code: string };
 };
 
@@ -44,6 +46,7 @@ export const education: EducationEntry[] = [
         grade: { label: "GPA", value: "3.25", scale: "4.00" },
         details: ["5-year programme including a 1-year English preparatory year"],
         clubs: ["ITU Shipbuilding Engineering Club"],
+        honours: ["Graduated with Honours, ranking second in the programme."],
     },
     {
         degree: "ATHENS Exchange Programme (TUD14)",
