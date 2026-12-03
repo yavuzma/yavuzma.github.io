@@ -51,7 +51,7 @@ export const education: EducationEntry[] = [
         honours: ["Graduated with Honours, ranking second in the programme."],
         thesis: {
             title: "Concept and Preliminary Design of TCSG FISILTI, a 69.5 m Multi-Mission Coast Guard Vessel",
-            url: "/docs/TCSG_FISILTI_Graduation_Thesis_Final.pdf",
+            url: "/docs/TCSG_FISILTI_Graduation_Thesis.pdf",
         },
     },
     {
