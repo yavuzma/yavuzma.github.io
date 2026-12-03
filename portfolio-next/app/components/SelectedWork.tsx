@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { projects, type Project } from "../data/projects";
 
-const ORDER = ["darpa", "kcs", "tcsg", "alicat", "offshore"];
+const ORDER = ["tcsg", "darpa", "kcs", "alicat", "offshore"];
 
 const pick = (ids: string[]) => ids.map((id) => projects.find((p) => p.id === id)).filter((p): p is Project => p !== undefined);
 

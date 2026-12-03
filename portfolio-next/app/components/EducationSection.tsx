@@ -37,6 +37,12 @@ export default function EducationSection() {
                                     </ul>
                                 </div>
                             )}
+                            {e.thesis && (
+                                <div className="card__clubs">
+                                    <p className="card__label">Thesis</p>
+                                    <p><a href={e.thesis.url}>{e.thesis.title} (PDF) {ARROW}</a></p>
+                                </div>
+                            )}
                             {e.clubs && (
                                 <div className="card__clubs">
                                     <p className="card__label">Clubs</p>

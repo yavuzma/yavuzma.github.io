@@ -29,6 +29,8 @@ export type EducationEntry = {
     clubs?: string[];
     // Shown on the site's education card only.
     honours?: string[];
+    // Shown on the site's education card only.
+    thesis?: { title: string; url: string };
     verify?: { url: string; code: string };
 };
 
@@ -47,6 +49,10 @@ export const education: EducationEntry[] = [
         details: ["5-year programme including a 1-year English preparatory year"],
         clubs: ["ITU Shipbuilding Engineering Club"],
         honours: ["Graduated with Honours, ranking second in the programme."],
+        thesis: {
+            title: "Concept and Preliminary Design of TCSG FISILTI, a 69.5 m Multi-Mission Coast Guard Vessel",
+            url: "/docs/TCSG_FISILTI_Graduation_Thesis_Final.pdf",
+        },
     },
     {
         degree: "ATHENS Exchange Programme (TUD14)",
