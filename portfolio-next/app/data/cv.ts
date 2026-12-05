@@ -27,9 +27,9 @@ export type EducationEntry = {
     grade?: { label: string; value: string; scale: string };
     details: string[];
     clubs?: string[];
-    // Shown on the site's education card only.
+    // Shown on the site's education card and the PDF CV (not on the /cv web page).
     honours?: string[];
-    // Shown on the site's education card only.
+    // Shown on the site's education card and the PDF CV (not on the /cv web page).
     thesis?: { title: string; url: string };
     verify?: { url: string; code: string };
 };
@@ -76,10 +76,11 @@ export type ExperienceEntry = {
     current: boolean;
     employment?: "Full-time";
     context?: string;
-    // Short note shown on the PDF only.
+    // Short note shown on the /cv web page only.
     cvNote?: string;
+    // Shown on the site and in the PDF CV.
     bullets: string[];
-    // Shorter wording for the one-page PDF; falls back to `bullets`.
+    // Shorter wording for the /cv web page; falls back to `bullets`.
     cvBullets?: string[];
     vessels?: Vessel[];
 };
@@ -224,7 +225,7 @@ export type CertificateDetail = {
 export type Certification = {
     name: string;
     issuer: string;
-    // Compact label for the one-page PDF.
+    // Compact label for the /cv web page.
     short: string;
     date?: string;
     url?: string;
